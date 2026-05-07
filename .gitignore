@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environments
+.env
+venv/
+.venv/
+env/
+
+# Jupyter / Colab checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# PyCharm
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (remove the line below if you want to upload your CSV)
+*.csv
+
+# Logs
+*.log
