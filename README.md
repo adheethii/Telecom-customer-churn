@@ -1,12 +1,11 @@
 # 📊 Telecom Customer Churn Prediction
 
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![Status](https://img.shields.io/badge/STATUS-COMPLETED-brightgreen?style=flat)
+
 A machine learning web application that predicts whether a telecom customer is likely to churn, built with Python and Streamlit.
-
----
-
-## 🚀 Live Demo
-
-> Run the app locally using the steps below.
 
 ---
 
@@ -32,7 +31,6 @@ Customer churn is one of the biggest challenges in the telecom industry. This pr
 7. **Model Export** — saved as `adh.model.sav` and `adh.scaler.sav` using `pickle`
 
 ---
-
 ## 🌐 Streamlit App Features
 
 - **Home Page** — Project overview, workflow summary, model details
@@ -64,7 +62,7 @@ telecom-customer-churn/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/telecom-customer-churn.git
+git clone https://github.com/adheethii/telecom-customer-churn.git
 cd telecom-customer-churn
 ```
 
